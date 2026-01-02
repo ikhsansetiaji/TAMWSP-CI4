@@ -142,17 +142,14 @@ php -S 0.0.0.0:8080 -t public
 1. Android dan backend harus berada di jaringan yang sama
 2. Jalankan melalui Android Studio
 
-🖼️ Screenshot Aplikasi
-## Screenshot
+## 🖼️ Screenshot Aplikasi
 
-### Daftar Mahasiswa
-![List](screenshots/list_mahasiswa.jpg)
+<p align="center">
+  <img src="screenshots/list_mahasiswa.jpg" width="250"/>
+  <img src="screenshots/form_tambah.jpg" width="250"/>
+  <img src="screenshots/form_edit.jpg" width="250"/>
+</p>
 
-### Form Tambah
-![Tambah](screenshots/form_tambah.jpg)
-
-### Form Edit
-![Edit](screenshots/form_edit.jpg)
 
 🛠️ Teknologi yang Digunakan
 
